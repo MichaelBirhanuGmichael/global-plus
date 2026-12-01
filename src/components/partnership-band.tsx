@@ -3,15 +3,17 @@ import Link from "next/link";
 import { DEALER_LINE } from "@/data/tires";
 import { posts } from "@/data/news";
 
-/* "Our partnership": the signing photo beside the dealership facts. Shown on the products pages and the homepage. */
+/* "Our partnership": the authorization letter beside the dealership facts. Shown on the products pages and the homepage. */
 export default function PartnershipBand() {
   const post = posts[0];
   return (
     <section className="pbSection" aria-labelledby="pb-title">
       <div className="pbShell pbGrid">
         <figure className="pbPhoto">
-          <Image src={post.image} alt={post.imageAlt} fill sizes="(max-width: 860px) 90vw, 440px" style={{ objectPosition: post.position }} />
-          <figcaption>Signing the EFFIPLUS dealership agreement</figcaption>
+          <a href={post.image} target="_blank" rel="noreferrer">
+            <Image src={post.image} alt={post.imageAlt} width={1600} height={2263} sizes="(max-width: 860px) 90vw, 420px" />
+          </a>
+          <figcaption>EFFIPLUS dealership authorization letter</figcaption>
         </figure>
         <div className="pbCopy">
           <p className="pbEyebrow">Official partnership</p>

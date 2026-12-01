@@ -26,9 +26,8 @@ export const posts: NewsPost[] = [
     date: "2026-11-19",
     excerpt:
       "Global Plus Business Group has signed an agreement making it the exclusive official dealer of EFFIPLUS truck and bus tires in Ethiopia, from 2027 to 2029.",
-    image: "/news/effiplus-dealership-signing.jpg",
-    imageAlt: "Global Plus and the Techking representative holding the signed dealership agreement at the Global Plus office",
-    position: "50% 30%",
+    image: "/news/effiplus-authorization-letter.jpg",
+    imageAlt: "Authorization letter from Hainan Techking Technology Limited, dated 10 November 2026, naming Global Plus Business Group One Member PLC the exclusive official dealer of EFFIPLUS tires in Ethiopia from 2027 to 2029",
     body: [
       "Global Plus Business Group One Member PLC has signed a dealership agreement with Techking, the maker of EFFIPLUS tires. Under the agreement, Global Plus is the exclusive official dealer of EFFIPLUS brand tires in Ethiopia for the period 1 January 2027 to 31 December 2029.",
       "Global Plus can supply EFFIPLUS truck and bus radial (TBR) tires to its customers across Ethiopia. Every tire supplied is covered by EFFIPLUS's warranty policy.",
@@ -40,12 +39,6 @@ export const posts: NewsPost[] = [
         src: "/news/effiplus-visit-group.jpg",
         alt: "The Global Plus team and the Techking representatives standing together in the Global Plus office",
         caption: "The Global Plus team with the Techking representatives at the Global Plus office.",
-      },
-      {
-        src: "/news/effiplus-ceo-logistics-head.jpg",
-        alt: "The CEO and the logistics head of Global Plus standing together in front of the Global Plus sign",
-        caption: "The CEO and the logistics head of Global Plus after the agreement was signed.",
-        position: "50% 36%",
       },
       {
         src: "/news/effiplus-dealership-meeting.jpg",

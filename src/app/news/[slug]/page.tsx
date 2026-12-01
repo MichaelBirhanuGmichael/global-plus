@@ -77,8 +77,10 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
 
           <aside className="nwAside">
             <figure className="nwPhoto">
-              <Image src={p.image} alt={p.imageAlt} width={960} height={1280} priority sizes="(max-width: 1000px) 92vw, 420px" />
-              <figcaption>Signing the EFFIPLUS dealership agreement.</figcaption>
+              <a href={p.image} target="_blank" rel="noreferrer">
+                <Image src={p.image} alt={p.imageAlt} width={1600} height={2263} priority sizes="(max-width: 1000px) 92vw, 420px" />
+              </a>
+              <figcaption>The EFFIPLUS dealership authorization letter. Select it to view it full size.</figcaption>
             </figure>
           </aside>
         </div>
