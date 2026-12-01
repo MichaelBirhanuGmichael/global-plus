@@ -28,8 +28,6 @@ export type TirePattern = {
   sizes: TireSize[];
   /** Product photo, a file in /public/products/tires/ (add it when the supplier's photo is available). */
   image?: string;
-  /** Short selling points from the supplier's catalogue (optional; the page shows the section only when present). */
-  features?: { title: string; text: string }[];
 };
 
 export const roads: Record<Road, { label: string; short: string; use: string }> = {
@@ -71,11 +69,6 @@ export const patterns: TirePattern[] = [
   {
     slug: "am4s-q659", name: "AM4S.Q659", road: "off",
     image: "/products/tires/am4s-q659.png",
-    features: [
-      { title: "High-strength carcass", text: "Improves structural integrity and safety for greater long-term value, with excellent retreadability." },
-      { title: "Cut-resistant crown", text: "A reinforced crown and cut-resistant compound give stronger puncture resistance and better rough-road performance." },
-      { title: "Reinforced bead", text: "The bead design raises load capacity for superior heavy-duty performance." },
-    ],
     sizes: rows([["12.00R20", "22PR", "21", "162/158K", 4750, 4250, "9.3", "TT"]]),
   },
   {
